@@ -6,13 +6,13 @@
 
 `use,cannonball -> dwarf multicannon`
 
-`attack,starlight*,attack,commander zilyana*`
+`attack,starlight*,attack,commander zilyana*` - attack starlight even if zilyana is on top of it.
 
 `view tag tabs` - no 2nd section means this will only match entries with no target.
 
 `use,grimy*`
 
-`take,*,attack,brutal black dragon*`
+`take,*,attack,brutal black dragon*` - pick up items that are under a brutal black dragon.
 
 More formally, each line has 1-4 comma-separated bits of text. 1st is the "option" of the menu entry to swap to the top, 2nd is the "target" of that menu entry. Generally, you can tell where the "option" ends and the "target" begins by the color of the text, although sometimes it may be hard to tell, such as when `use`ing an item on something else (see above for how to swap this). The 3rd and 4th cause the swap to only activate when the top menu entry matches them in option and target.
 
