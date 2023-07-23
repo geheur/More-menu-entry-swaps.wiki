@@ -22,7 +22,7 @@ Custom hides are done similarly, but do not support the top entry conditional (3
 
 ### Custom swap limitations:
 
-Jagex's rules limit the swapping of some entries:
+Jagex's rules limit the swapping and hiding of some entries:
 
 - Build/remove in the POH.
 
