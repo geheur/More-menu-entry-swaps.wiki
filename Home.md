@@ -10,7 +10,7 @@
 
 `view tag tabs` - no 2nd section means this will only match entries with no target.
 
-`use,grimy*`
+`use,grimy*` - changes the left-click on all "grimy" herbs.
 
 `take,*,attack,brutal black dragon*` - pick up items that are under a brutal black dragon.
 
