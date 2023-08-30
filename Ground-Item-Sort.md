@@ -2,7 +2,7 @@
 
 Add a list of item names, one per line, in the order you'd like them to show up in at the top of the list of ground item menu entries. Supports wildcards (e.g. `super restore*` matches super restores regardless of dose count).
 
-You can also sort things to the bottom of the menu (`bones,-1`). The number after the comma is the item's "value". This value is approximately 2.147b for items with no value set (e.g. `overload*`), and 0 for items that you did not add to the list.
+You can also sort things to the bottom of the menu (`bones,-1`). The number after the comma is the item's "value". This value is approximately 2.147b for items in the list with no value set (e.g. `overload*`), and 0 for items that you did not add to the list.
 
 You can match only noted or unnoted items e.g. `noted:iron ore`, `unnoted:iron ore,-1`.
 
