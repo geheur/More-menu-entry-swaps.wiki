@@ -8,4 +8,4 @@ You can match only noted or unnoted items e.g. `noted:iron ore`, `unnoted:iron o
 
 You can match all of ground item's highlighted or hidden items with the special names `###highlighted###` and `###hidden###`.
 
-Currently no support for using ge value to sort the list, or using item quantities except via `###highlighted###` and `###hidden###`, which support quantities in the Ground Items plugin.
+Currently no support for using ge value to sort the list, or using item quantities except via `###highlighted###` and `###hidden###`, which support quantities in the Ground Items plugin. There is also no way to deprioritize menu entries.
