@@ -1,5 +1,3 @@
-(Released in 3.4.0 which may not be released yet)
-
 Add a list of item names, one per line, in the order you'd like them to show up in at the top of the list of ground item menu entries. Supports wildcards (e.g. `super restore*` matches super restores regardless of dose count).
 
 You can also sort things to the bottom of the menu (`bones,-1`). The number after the comma is the item's "value". This value is approximately 2.147b for items in the list with no value set (e.g. `overload*`), and 0 for items that you did not add to the list. You can set any value if you want, as long as it's not bigger than 2.147 billion, but note that if you don't set a value, the order that you put the items in in the list will be the order in which they show up in the list.
