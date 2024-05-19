@@ -24,8 +24,6 @@ Custom hides are done similarly, but do not support the top entry conditional (3
 
 Jagex's rules limit the swapping and hiding of some entries:
 
-- Build/remove in the POH.
-
 - Lure/Knock-out in blackjacking.
 
 - Player entries, including non-combat entries such as "trade with".
