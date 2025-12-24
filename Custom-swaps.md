@@ -22,6 +22,17 @@ More formally, each line has 1-4 comma-separated bits of text. 1st is the "optio
 
 Custom hides are done similarly, but do not support the top entry conditional (3rd and 4th sections).
 
+### Priority ###
+
+Lines lower in the list have higher priority. So you can create a ranking of e.g. npc priority by ordering several lines in the correct order:
+
+```
+attack,npc1*
+attack,npc2*
+```
+
+This will prefer npc2 above all npcs, and npc1 above all npcs except for npc2.
+
 ### Custom swap limitations:
 
 Jagex's rules limit the swapping and hiding of some entries:
