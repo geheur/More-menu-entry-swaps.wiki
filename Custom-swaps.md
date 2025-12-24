@@ -1,7 +1,5 @@
 ### Custom swaps quick start examples:
 
-Each line in the list represents a menu swap. Some examples swaps:
-
 `catch,eclectic impling`
 
 `attack,mutated bloodveld*` - `*` is to avoid writing out the `(level-123)` text.
