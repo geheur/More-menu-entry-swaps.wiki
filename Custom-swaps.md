@@ -14,6 +14,8 @@
 
 `take,*,attack,brutal black dragon*` - pick up items that are under a brutal black dragon.
 
+`bank,banker,*,banker` - use the bank option on the banker, but only if you would have interacted with the banker by clicking (i.e. nothing is inbetween the banker and your camera).
+
 More formally, each line has 1-4 comma-separated bits of text. 1st is the "option" of the menu entry to swap to the top, 2nd is the "target" of that menu entry. Generally, you can tell where the "option" ends and the "target" begins by the color of the text, although sometimes it may be hard to tell, such as when `use`ing an item on something else (see above for how to swap this). The 3rd and 4th cause the swap to only activate when the top menu entry matches them in option and target.
 
 `*` can be used to represent any text, e.g. if you want a swap to apply to multiple similarly named items/npcs, or you don't care what a particular option or target contains, or you don't want to write out the entire menu text.
