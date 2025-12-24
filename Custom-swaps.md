@@ -1,5 +1,7 @@
 ### Custom swaps quick start examples:
 
+Put each on its own separate line, separated by a newline (enter key).
+
 `catch,eclectic impling`
 
 `attack,mutated bloodveld*` - `*` is to avoid writing out the `(level-123)` text.
