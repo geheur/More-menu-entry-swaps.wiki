@@ -4,11 +4,9 @@ Put each on its own separate line, separated by a newline (enter key).
 
 `catch,eclectic impling`
 
-`attack,mutated bloodveld*` - `*` is to avoid writing out the `(level-123)` text.
-
 `use,cannonball -> dwarf multicannon`
 
-`attack,starlight*` - attack starlight even if another npc (such as zilyana) is on top of it.
+`attack,starlight*` - attack starlight even if another npc (such as zilyana) is on top of it. `*` is to avoid writing out the `(level-123)` text.
 
 `view tag tabs` - no 2nd section means this will only match entries with no target.
 
