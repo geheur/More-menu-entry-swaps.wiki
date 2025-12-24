@@ -2,6 +2,8 @@
 
 Each line prioritizes a certain menu entry to the top of the menu. Separate lines with a newline (enter key).
 
+`catch,eclectic impling`
+
 `attack,mutated bloodveld*` -  `*` is to avoid writing out the `(level-123)` text.
 
 `use,cannonball -> dwarf multicannon`
