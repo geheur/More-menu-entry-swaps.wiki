@@ -6,7 +6,7 @@
 
 `use,cannonball -> dwarf multicannon`
 
-`attack,starlight*,attack,commander zilyana*` - attack starlight even if zilyana is on top of it.
+`attack,starlight*` - attack starlight even if another npc (such as zilyana) is on top of it.
 
 `view tag tabs` - no 2nd section means this will only match entries with no target.
 
