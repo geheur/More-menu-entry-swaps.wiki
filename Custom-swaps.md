@@ -1,6 +1,6 @@
 ### Custom swaps quick start examples:
 
-Put each on its own separate line, separated by a newline (enter key).
+Each line prioritizes a certain menu entry to the top of the menu. Separate lines with a newline (enter key).
 
 `catch,eclectic impling`
 
