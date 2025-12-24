@@ -1,6 +1,6 @@
 ### Custom swaps quick start examples:
 
-Each line in the list represents a menu swap. Some examples are:
+Each line in the list represents a menu swap. Some examples swaps:
 
 `catch,eclectic impling`
 
